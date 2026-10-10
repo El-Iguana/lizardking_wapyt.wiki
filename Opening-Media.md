@@ -39,14 +39,17 @@ Playlists from VLC, mpv, foobar2000 and others work: relative paths,
 `file://` addresses and web addresses are all understood. To save one, see
 [Playlists and Resume](Playlists-and-Resume).
 
-## Media servers on your network (DLNA)
+## Open Media Server (Ctrl+D)
 
 If a NAS or another computer shares media over **DLNA / UPnP** (MiniDLNA,
-Plex, Jellyfin, Serviio, a router's media server…), open **Open File** and pick
-**Network (DLNA)** in the places. LizardKing searches the network for a couple
+Plex, Jellyfin, Serviio, a router's media server…), choose **Media → Open Media
+Server (DLNA)** (**Ctrl+D**), or **Network (DLNA)** in the places of **Open
+File**. LizardKing searches the network for a couple
 of seconds and lists the servers it finds; open one and browse its folders the
 way it organises them (Music → Album, Artist, Genre; Video → All Video,
-Recently Added; Browse Folders for the folders on disk).
+Recently Added; Browse Folders for the folders on disk). The path field shows
+where you are, as *NAS › Video › Recently Added*; type a folder on your disk
+there to go back to your files.
 
 - Double-click a film or track to play it; select several, or none for the
   whole folder, and **Play** or **Enqueue**. Albums keep the server's track

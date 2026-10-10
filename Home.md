@@ -36,7 +36,7 @@ do anything."*) and for El Iguana.
 
 ## At a glance
 
-- Plays **anything ffmpeg reads**, from your own disk or a **DLNA media server** (a NAS), with nothing to import first
+- Plays **anything ffmpeg reads**, from your own disk or a **DLNA media server** (a NAS, **Ctrl+D**), with nothing to import first
 - **Direct** when the browser can, **transcoded** when it can't (your NVIDIA
   card's encoder if you have one), and *Media Information* tells you which and why
 - **Subtitles** beside the file or inside it; **audio tracks** switch mid-film

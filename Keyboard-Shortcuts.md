@@ -39,6 +39,7 @@ open.
 |---|---|
 | **Ctrl+O** | Open file |
 | **Ctrl+F** | Open folder |
+| **Ctrl+D** | Open media server (DLNA) |
 | **Ctrl+N** | Open network stream |
 | **Ctrl+Y** | Save playlist |
 | **Ctrl+I** | Media information |
