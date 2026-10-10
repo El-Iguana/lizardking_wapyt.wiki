@@ -13,8 +13,10 @@ shows which, and why.
 | **Video** | H.264 (8-bit), VP8, VP9; **HEVC** and **AV1** where the browser decodes them |
 | **Audio** | AAC, MP3, Opus, Vorbis, FLAC; PCM in WAV; AC-3 and E-AC-3 where the browser decodes them |
 
-LizardKing asks your browser what it can decode when the page opens, so
-the same file may play directly in one browser and be transcoded in another.
+LizardKing asks what it can decode when it opens, so the same file may play
+directly in one browser and be transcoded in another. The desktop app is
+Electron's Chromium: it decodes what Chrome does (H.264, AAC, VP9, Opus, …, but
+not HEVC), so it plays the same files directly.
 If a file sent directly still fails to decode, LizardKing switches it to a
 transcode by itself and carries on from the same moment.
 

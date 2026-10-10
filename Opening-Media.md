@@ -39,6 +39,28 @@ Playlists from VLC, mpv, foobar2000 and others work: relative paths,
 `file://` addresses and web addresses are all understood. To save one, see
 [Playlists and Resume](Playlists-and-Resume).
 
+## Media servers on your network (DLNA)
+
+If a NAS or another computer shares media over **DLNA / UPnP** (MiniDLNA,
+Plex, Jellyfin, Serviio, a router's media server…), open **Open File** and pick
+**Network (DLNA)** in the places. LizardKing searches the network for a couple
+of seconds and lists the servers it finds; open one and browse its folders the
+way it organises them (Music → Album, Artist, Genre; Video → All Video,
+Recently Added; Browse Folders for the folders on disk).
+
+- Double-click a film or track to play it; select several, or none for the
+  whole folder, and **Play** or **Enqueue**. Albums keep the server's track
+  order, and each title shows the artist and album the server knows.
+- Media from a server plays exactly like a local file: what the player can
+  decode streams as it is, everything else (HEVC, E-AC-3, DTS…) is
+  [transcoded](Formats-and-Transcoding) while you watch, with seeking anywhere,
+  subtitles inside the file, audio track choice, resume and Recent.
+- **Show all files** also lists pictures (which LizardKing does not open).
+
+Nothing is needed on the server's side beyond having DLNA turned on. Your
+computer's firewall has to let the server's answers in (they come back to the
+port LizardKing searched from); the servers must be on the same network.
+
 ## Open Network Stream (Ctrl+N)
 
 An `http://` or `https://` address of a file or an HLS stream (`.m3u8`) that

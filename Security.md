@@ -23,5 +23,10 @@ could reach it, so run it on a computer that is yours.
 
 ## What leaves your computer
 
-Nothing. LizardKing makes no requests of its own to the internet. A network
-stream you open is fetched by your browser from where you point it.
+Nothing goes to the internet: LizardKing makes no requests of its own there. A
+network stream you open is fetched from where you point it.
+
+On your **local network**, it only talks to media servers when you open
+**Network (DLNA)**: it sends a standard SSDP search, which stays on your
+network, and browses and plays from the servers that answer. It will only play
+addresses on a server it found that way.
