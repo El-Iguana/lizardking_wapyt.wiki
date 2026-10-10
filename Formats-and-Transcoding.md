@@ -3,7 +3,7 @@ If it can, the file is sent untouched; if not, ffmpeg turns it into something
 the browser plays, while you watch. **Tools → Media Information** (**Ctrl+I**)
 shows which, and why.
 
-![Media Information for an HEVC film: Transcoded, because of H.265 video and AC-3 audio, with the encoder, the file's details and its video stream](https://raw.githubusercontent.com/wiki/El-Iguana/lizardking_wapyt/images/media-information.png)
+![Media Information for an HEVC film (the LizardKing poster film playing behind it): Transcoded, because of H.265 video and AC-3 audio, with the encoder, the file's details and its video stream](https://raw.githubusercontent.com/wiki/El-Iguana/lizardking_wapyt/images/media-information.png)
 
 ## Plays directly
 

@@ -1,6 +1,6 @@
 ## Open File (Ctrl+O)
 
-![The Open Media dialog: buttons for Home, Videos, Music, Downloads and Desktop, a path field, and a folder's films and music](https://raw.githubusercontent.com/wiki/El-Iguana/lizardking_wapyt/images/open-dialog.png)
+![The Open Media dialog over the LizardKing poster film: buttons for Home, Videos, Music, Downloads, Desktop and Network (DLNA), a path field, and a folder's films, subtitles and music](https://raw.githubusercontent.com/wiki/El-Iguana/lizardking_wapyt/images/open-dialog.png)
 
 The dialog browses the computer LizardKing runs on:
 
