@@ -29,12 +29,10 @@ uv run python service.py
 It prints a link and opens it in your browser:
 
 ```
-LizardKing: http://127.0.0.1:8777/lizardking/?key=…
+LizardKing: http://127.0.0.1:8777/lizardking/
 ```
 
-The `key` lets your browser in (see [Security](Security)). After the first
-visit the browser remembers it, so you can bookmark
-`http://127.0.0.1:8777/lizardking/`.
+There is no login and no key; bookmark that address if you like.
 
 Name files or folders to start playing them straight away:
 
@@ -44,6 +42,18 @@ uv run python service.py ~/Videos/film.mkv ~/Music/album/
 
 `--no-browser` prints the link without opening it. Stop LizardKing with
 **Ctrl+C**; any running transcodes stop with it.
+
+## As a desktop app
+
+To have LizardKing in its own window and in your application menu, without a
+browser:
+
+```bash
+desktop/install.sh
+```
+
+It needs Node.js (`npm`). Then start **LizardKing** from the menu. Closing the
+window stops it. Run the installer again if you move the folder.
 
 ## Update
 

@@ -39,4 +39,4 @@ do anything."*) and for El Iguana.
 - **Playlist** panel, saved as M3U; **recent files**; **resume** where you stopped
 - Speed, jump to time, next frame, **A→B loop**, **snapshot**, fit and zoom
 - VLC's keyboard shortcuts where they fit
-- Runs on **your machine only** (127.0.0.1), behind an access key
+- Runs on **your machine only** (127.0.0.1); no login, no key

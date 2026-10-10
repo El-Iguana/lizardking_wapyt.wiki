@@ -1,12 +1,3 @@
-## "LizardKing is locked"
-
-Open it with the link it printed when it started (ending in `?key=…`). The key
-is also in `~/.local/share/lizardking/access.key`:
-
-```bash
-echo "http://127.0.0.1:8777/lizardking/?key=$(cat ~/.local/share/lizardking/access.key)"
-```
-
 ## The page stays blank or says it failed to start
 
 - Did you build the widgets? `../wa_pytincture_widgetset/scripts/dev_wheel.sh appcode`,

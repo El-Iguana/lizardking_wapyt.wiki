@@ -8,7 +8,7 @@ the pitfalls are in
 
 | Path | What |
 |---|---|
-| `service.py` | Starts everything: pyTincture, the media routes, the access key, the command line |
+| `service.py` | Starts everything: pyTincture, the media routes, the command line |
 | `appcode/lizardking.py` | The page, in Python, run by Pyodide in the browser |
 | `appcode/static/` | A little JavaScript (codec checks, snapshot, fit/zoom), CSS, the logo and the poster |
 | `appcode/services/player_service.py` | The page's server calls: browse, prepare, info, positions, playlists |
@@ -29,7 +29,7 @@ a real transcode with a seek, playlists, subtitles, the store, and two
 pyTincture rules that would otherwise only fail at run time.
 
 `tests/e2e/ui_check.py` makes its own media with ffmpeg, starts the server
-and drives the page in Chromium: 29 checks, from the access key through
+and drives the page in Chromium: 29 checks, from opening without a key through
 direct play, transcoding, seeking, audio tracks, folders, playlists and resume.
 `CHROME=/path/to/chrome` picks a browser.
 

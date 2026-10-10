@@ -6,20 +6,11 @@ can talk to it.
 It listens on **127.0.0.1** only: nothing on your network can reach it. There
 is no setting to change that, on purpose.
 
-## Only you on this computer
+## No login
 
-Every account on a computer can reach 127.0.0.1, so LizardKing also asks for an
-**access key**, as Jupyter does:
-
-- The link it prints ends in `?key=…`. Opening it gives your browser a cookie,
-  and from then on the plain address works.
-- Without the key or the cookie, every page, call and media address answers
-  *LizardKing is locked*.
-- The key is in `~/.local/share/lizardking/access.key`, readable only by you,
-  and stays the same between runs, so bookmarks keep working.
-- Delete that file to make a new key; old cookies stop working.
-
-On a computer only you use, `LIZARDKING_NO_KEY=1` turns the key off.
+LizardKing is a stand-alone app for you: it asks for no password and no key.
+Because it only listens on 127.0.0.1, another account on the same computer
+could reach it, so run it on a computer that is yours.
 
 ## No other web page can reach your files
 
