@@ -58,6 +58,9 @@ there to go back to your files.
   decode streams as it is, everything else (HEVC, E-AC-3, DTS…) is
   [transcoded](Formats-and-Transcoding) while you watch, with seeking anywhere,
   subtitles inside the file, audio track choice, resume and Recent.
+- **Video thumbnails**: each film shows a frame from about a tenth of the way
+  in, made the first time you see it and remembered after that, so a folder
+  opens with its pictures straight away the next time.
 - **Album art**: music shows its cover large in the player. A file's own
   embedded cover comes first; a track without one shows the art the server has
   for it, or for its album; with none at all, the LizardKing poster.
