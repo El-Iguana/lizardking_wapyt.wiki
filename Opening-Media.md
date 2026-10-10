@@ -58,6 +58,9 @@ there to go back to your files.
   decode streams as it is, everything else (HEVC, E-AC-3, DTS…) is
   [transcoded](Formats-and-Transcoding) while you watch, with seeking anywhere,
   subtitles inside the file, audio track choice, resume and Recent.
+- **Album art**: music shows its cover large in the player. A file's own
+  embedded cover comes first; a track without one shows the art the server has
+  for it, or for its album; with none at all, the LizardKing poster.
 - **Show all files** also lists pictures (which LizardKing does not open).
 
 Nothing is needed on the server's side beyond having DLNA turned on. Your

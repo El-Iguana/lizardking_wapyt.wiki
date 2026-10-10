@@ -59,8 +59,12 @@ a random item and plays every item once before any repeats. Set from the
 
 ## Music
 
-Audio files show their **embedded cover art** and are titled from their tags
-(*Song 2 — The Doors — Album*), so an album plays like one.
+Audio files show their **cover art** large in the player, with the title and
+artist beneath, and are titled from their tags (*Song 2 — The Doors — Album*),
+so an album plays like one. The cover is the one embedded in the file; music
+from a [media server](Opening-Media#open-media-server-ctrld) without one shows
+the album art the server has. With no cover anywhere, the Lizard King himself
+takes the stage.
 
 ## Dark and light
 
