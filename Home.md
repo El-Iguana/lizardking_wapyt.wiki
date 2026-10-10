@@ -45,3 +45,5 @@ do anything."*) and for El Iguana.
 - VLC's keyboard shortcuts where they fit
 - A **desktop app** in its own window (Electron), started from your application menu
 - Runs on **your machine only** (127.0.0.1); no login, no key
+
+![LizardKing playing an album with no cover art: the LizardKing poster fills the player, with the track title and artist beneath it and the album's five tracks in the playlist](https://raw.githubusercontent.com/wiki/El-Iguana/lizardking_wapyt/images/lizardking-music.png)

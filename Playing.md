@@ -66,6 +66,8 @@ from a [media server](Opening-Media#open-media-server-ctrld) without one shows
 the album art the server has. With no cover anywhere, the Lizard King himself
 takes the stage.
 
+![LizardKing playing an album with no cover art: the LizardKing poster fills the player, with the track title and artist beneath it and the album's five tracks in the playlist](https://raw.githubusercontent.com/wiki/El-Iguana/lizardking_wapyt/images/lizardking-music.png)
+
 ## Dark and light
 
 **View → Dark / Light**. Dark is the default.
