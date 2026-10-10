@@ -8,8 +8,6 @@ everything else (HEVC, ten-bit video, AC-3, DTS, WMA, AVI, …) is
 transcoded on the fly by ffmpeg, with the full length shown and seeking
 anywhere.
 
-![LizardKing playing a transcoded HEVC film with its embedded English subtitles, a playlist of two films and an album beside it](https://raw.githubusercontent.com/wiki/El-Iguana/lizardking_wapyt/images/lizardking.png)
-
 It is built on [pyTincture](https://github.com/pytincture/pytincture): the
 interface is Python running in Electron's Chromium (Pyodide), using the
 [wapyt](https://github.com/WAwesome-AI/wa_pytincture_widgetset) widgets, and
