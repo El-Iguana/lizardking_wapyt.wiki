@@ -1,0 +1,61 @@
+## Open File (Ctrl+O)
+
+![The Open Media dialog: buttons for Home, Videos, Music, Downloads and Desktop, a path field, and a folder's films and music](https://raw.githubusercontent.com/wiki/El-Iguana/lizardking_wapyt/images/open-dialog.png)
+
+The dialog browses the computer LizardKing runs on:
+
+- **Places** along the top: your home folder, Videos, Music, Downloads,
+  Desktop, and drives mounted under `/run/media`, `/media` and `/mnt`.
+- **The path field**: type or paste a folder and press **Enter**. **↑ Up**
+  goes to the parent folder.
+- **The list** shows folders and media (video, audio, subtitles, playlists).
+  Tick **Show all files** to see everything. **Filter** narrows it as you type.
+
+Then:
+
+| To | Do |
+|---|---|
+| Play one file | Double-click it |
+| Open a folder | Double-click it |
+| Play several files | Select them (Ctrl/Shift+click) and press **Play** |
+| Add to what is playing instead | Select and press **Enqueue** |
+| Play the whole folder you are in | Press **Play** with nothing selected |
+
+**Include subfolders** decides whether a folder brings the media in its
+subfolders too. Files are queued in natural order: *Episode 2* before
+*Episode 10*.
+
+LizardKing opens the dialog where you last were.
+
+## Open Folder (Ctrl+F)
+
+The same dialog showing folders only: pick one and press **Play Folder** (or
+**Enqueue**). An album or a season in one go.
+
+## Playlists
+
+Pick an `.m3u` or `.m3u8` file in Open File and its entries are queued.
+Playlists from VLC, mpv, foobar2000 and others work: relative paths,
+`file://` addresses and web addresses are all understood. To save one, see
+[Playlists and Resume](Playlists-and-Resume).
+
+## Open Network Stream (Ctrl+N)
+
+An `http://` or `https://` address of a file or an HLS stream (`.m3u8`) that
+the browser can play. These play directly; streams that need ffmpeg (RTSP,
+RTMP, formats the browser can't decode) are on the
+[roadmap](https://github.com/El-Iguana/lizardking_wapyt/blob/main/ROADMAP.md).
+
+## Open Recent
+
+**Media → Open Recent** lists the last files you played, newest first.
+Choosing one plays it from where you stopped. **Clear Recent** empties the list.
+
+## From the command line
+
+```bash
+uv run python service.py film.mkv "Season 1/" party.m3u8
+```
+
+Files, folders and playlists named when LizardKing starts are queued as soon as
+the page opens.
