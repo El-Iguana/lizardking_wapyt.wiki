@@ -10,7 +10,7 @@ the pitfalls are in
 |---|---|
 | `service.py` | Starts everything: pyTincture, the media routes, the access key, the command line |
 | `appcode/lizardking.py` | The page, in Python, run by Pyodide in the browser |
-| `appcode/static/` | A little JavaScript (codec checks, snapshot, fit/zoom), CSS, the logo |
+| `appcode/static/` | A little JavaScript (codec checks, snapshot, fit/zoom), CSS, the logo and the poster |
 | `appcode/services/player_service.py` | The page's server calls: browse, prepare, info, positions, playlists |
 | `appcode/services/media.py` | ffprobe and the direct-or-transcode decision |
 | `appcode/services/transcode.py` | HLS transcoding sessions |

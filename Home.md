@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/El-Iguana/lizardking_wapyt/images/lizardking-brand.jpg" alt="LizardKing: an iguana in a fez and a white shirt, singing into a vintage microphone" width="280"></p>
+
 **LizardKing** is a local media player in the browser, in the spirit of VLC.
 Open any file on your disk and it plays. What the browser can decode is served
 as it is; everything else (HEVC, ten-bit video, AC-3, DTS, WMA, AVI, …) is
