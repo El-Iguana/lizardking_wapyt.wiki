@@ -30,3 +30,9 @@ On your **local network**, it only talks to media servers when you open
 **Network (DLNA)**: it sends a standard SSDP search, which stays on your
 network, and browses and plays from the servers that answer. It will only play
 addresses on a server it found that way.
+
+The servers it finds are remembered (name, identifier and address, in
+`state.json` with your other settings) so they open without a new search. A
+remembered server is asked who it is before it is used, and only counts if it
+is the same server; nothing on the network is contacted until you open the
+media servers or play something from one.
