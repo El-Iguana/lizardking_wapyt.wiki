@@ -35,9 +35,13 @@ Everything else, for example:
 
 ### How
 
-ffmpeg converts to H.264 video and AAC stereo sound, delivered as HLS in
+ffmpeg converts to H.264 video and AAC sound, delivered as HLS in
 four-second pieces:
 
+- **Surround stays surround**: a 5.1 track (AC-3, E-AC-3, DTS…) is kept as
+  5.1, and 7.1 becomes 5.1. With stereo speakers or headphones your computer
+  mixes it down, as it would for any 5.1 file. Stereo and mono tracks come
+  out stereo.
 - The **whole length is known at once**, so the seek bar is complete from the
   first second.
 - Pieces are made as they are needed. **Jumping far ahead** restarts ffmpeg
