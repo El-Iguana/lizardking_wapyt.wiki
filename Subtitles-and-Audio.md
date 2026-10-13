@@ -12,9 +12,23 @@ in the bar and in **Subtitles → Subtitle Track**:
 Forced subtitle tracks inside a file are switched on by themselves. **V** steps through the tracks
 and back to off; **C** turns subtitles on and off.
 
-**Image subtitles** (Blu-ray PGS, DVD VobSub) cannot be shown yet: *Media
-Information* lists them as not supported. Burning them into the picture is on
-the [roadmap](https://github.com/El-Iguana/lizardking_wapyt/blob/main/ROADMAP.md).
+### Image subtitles (Blu-ray PGS, DVD VobSub)
+
+Blu-ray and DVD rips often carry their subtitles as pictures, not text. They
+are in **Subtitles → Subtitle Track** after the text tracks, marked *(image)*,
+and **V** steps to them too. (The **CC** button in the bar lists text tracks
+only.)
+
+A browser cannot show these, so LizardKing draws the one you choose into the
+picture, which means the film is [transcoded](Formats-and-Transcoding) while
+it shows: playback carries on from the same moment after a second or two, and
+goes back to playing directly when you turn it off. Captions keep their shape
+and stay inside the picture on films with black bars cut off.
+
+- After jumping into the middle of a caption, that one may not appear; the
+  next one does.
+- Image subtitles in separate files (`.sup`, `.sub` / `.idx`) are not read
+  yet, and forced image tracks are not switched on by themselves.
 
 ## Audio tracks
 

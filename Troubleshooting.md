@@ -43,6 +43,6 @@ transcode is on the roadmap.
 
 - Sidecar files must start with the video's name: `Film.mkv` takes
   `Film.srt` and `Film.en.srt`, not `film-subs.srt`.
-- Image subtitles (PGS, VobSub) aren't supported yet; Media Information lists
-  them.
+- Image subtitles (PGS, VobSub) are in **Subtitles → Subtitle Track**, marked
+  *(image)*, or reached with **V**; the **CC** button does not list them.
 - Turn them on with **V**, **C** or the **CC** button.

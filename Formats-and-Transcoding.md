@@ -32,6 +32,8 @@ Everything else, for example:
 - **AVI, WMV, FLV, MPEG-2, VOB, RealMedia** and the like
 - **WMA, APE, WavPack, ALAC, AIFF**
 - Any file played with an **audio track other than its default**
+- Any file while an **image subtitle** (PGS, VobSub) is switched on: it is
+  drawn into the picture
 
 ### How
 
@@ -59,6 +61,5 @@ four-second pieces:
 - **Copying** video that only needs a new container (H.264 in an AVI, say):
   it is re-encoded for now.
 - **HDR** films are converted without tone mapping, so colours look washed out.
-- **Image subtitles** cannot be burned in.
 
 These are on the [roadmap](https://github.com/El-Iguana/lizardking_wapyt/blob/main/ROADMAP.md).
