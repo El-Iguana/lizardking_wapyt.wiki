@@ -44,6 +44,9 @@ four-second pieces:
   5.1, and 7.1 becomes 5.1. With stereo speakers or headphones your computer
   mixes it down, as it would for any 5.1 file. Stereo and mono tracks come
   out stereo.
+- **HDR becomes SDR**: an HDR10 or HLG film is tone mapped, so its colours
+  and brightness look right on an ordinary screen instead of grey and washed
+  out. *Media Information* says *HDR: yes, tone mapped to SDR*.
 - The **whole length is known at once**, so the seek bar is complete from the
   first second.
 - Pieces are made as they are needed. **Jumping far ahead** restarts ffmpeg
@@ -60,6 +63,7 @@ four-second pieces:
 
 - **Copying** video that only needs a new container (H.264 in an AVI, say):
   it is re-encoded for now.
-- **HDR** films are converted without tone mapping, so colours look washed out.
+- **Dolby Vision** films with no HDR10 layer (profile 5, mostly from
+  streaming services) are not tone mapped and keep their wrong colours.
 
 These are on the [roadmap](https://github.com/El-Iguana/lizardking_wapyt/blob/main/ROADMAP.md).

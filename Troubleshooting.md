@@ -39,6 +39,13 @@ transcode is on the roadmap.
   still be too much for a slow CPU.
 - Only two transcodes run at once; a third makes the oldest idle one stop.
 
+## An HDR film looks grey and washed out
+
+- Open **Media Information** (**Ctrl+I**). A transcoded HDR film should say
+  *HDR: yes, tone mapped to SDR*. If it says only *yes*, your ffmpeg was built
+  without the `zscale` filter (libzimg): install a fuller build.
+- Dolby Vision films with no HDR10 layer are not tone mapped yet.
+
 ## Subtitles don't appear
 
 - Sidecar files must start with the video's name: `Film.mkv` takes
